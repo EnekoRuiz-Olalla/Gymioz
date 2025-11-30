@@ -1,0 +1,1449 @@
+[
+  {
+    "id": "bench_press_barbell",
+    "name": "Press banca barra",
+    "muscleGroup": "pecho",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["press de banca"],
+    "notes": "Escápulas retraídas, pies firmes y barra al pecho medio."
+  },
+  {
+    "id": "bench_press_incline_barbell",
+    "name": "Press banca inclinado barra",
+    "muscleGroup": "pecho",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Banco 20-30°, baja al pecho alto sin rebotar."
+  },
+  {
+    "id": "bench_press_dumbbell_flat",
+    "name": "Press banca mancuernas",
+    "muscleGroup": "pecho",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Recorrido controlado, juntas mancuernas arriba sin chocarlas."
+  },
+  {
+    "id": "bench_press_dumbbell_incline",
+    "name": "Press inclinado mancuernas",
+    "muscleGroup": "pecho",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Codos en 45°, controla la bajada."
+  },
+  {
+    "id": "chest_fly_dumbbell",
+    "name": "Aperturas mancuernas",
+    "muscleGroup": "pecho",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Ligera flexión de codo, estira sin sobrecargar hombro."
+  },
+  {
+    "id": "chest_fly_cable",
+    "name": "Aperturas en polea",
+    "muscleGroup": "pecho",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Cruza manos al frente, controlando tensión constante."
+  },
+  {
+    "id": "dips_chest",
+    "name": "Fondos en paralelas (pecho)",
+    "muscleGroup": "pecho",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Inclinación ligera al frente, rango hasta 90° de codo."
+  },
+  {
+    "id": "push_up",
+    "name": "Flexiones",
+    "muscleGroup": "pecho",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Cuerpo en línea, baja con control hasta tocar el pecho."
+  },
+  {
+    "id": "chest_press_machine",
+    "name": "Press en máquina",
+    "muscleGroup": "pecho",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Ajusta asiento para que agarraderas queden a mitad de pecho."
+  },
+  {
+    "id": "pull_up",
+    "name": "Dominadas pronas",
+    "muscleGroup": "espalda",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Pecho a la barra, evita balanceos."
+  },
+  {
+    "id": "chin_up",
+    "name": "Dominadas supinas",
+    "muscleGroup": "espalda",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Palmas hacia ti, enfoca bíceps y dorsal."
+  },
+  {
+    "id": "lat_pulldown_wide",
+    "name": "Jalón al pecho agarre ancho",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Lleva barra al pecho alto, hombros abajo."
+  },
+  {
+    "id": "lat_pulldown_close",
+    "name": "Jalón al pecho agarre cerrado",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Elbows pegados, trabaja dorsal bajo."
+  },
+  {
+    "id": "seated_cable_row",
+    "name": "Remo en polea sentado",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Espalda neutra, retrae escápulas al final."
+  },
+  {
+    "id": "barbell_row_pendlay",
+    "name": "Remo barra Pendlay",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Espalda paralela al suelo, pausa en el suelo cada rep."
+  },
+  {
+    "id": "dumbbell_row_single_arm",
+    "name": "Remo mancuerna a una mano",
+    "muscleGroup": "espalda",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Tira hacia la cadera, hombro estable."
+  },
+  {
+    "id": "t_bar_row",
+    "name": "Remo en T",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Codos a 45°, evita hiperextender lumbar."
+  },
+  {
+    "id": "face_pull",
+    "name": "Face pull",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Cuerda a la cara, rotación externa ligera."
+  },
+  {
+    "id": "reverse_fly_dumbbell",
+    "name": "Aperturas inversas mancuernas",
+    "muscleGroup": "espalda",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Tronco inclinado, separa sin encoger trapecio."
+  },
+  {
+    "id": "deadlift_conventional",
+    "name": "Peso muerto convencional",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Barra pegada a espinillas, empuja con piernas."
+  },
+  {
+    "id": "deadlift_romanian",
+    "name": "Peso muerto rumano",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Caderas atrás, rodillas semi flexionadas, siente isquios."
+  },
+  {
+    "id": "rack_pull",
+    "name": "Rack pull",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Recorrido parcial desde soportes, enfoca espalda alta."
+  },
+  {
+    "id": "hyperextension_back",
+    "name": "Hiperextensiones lumbares",
+    "muscleGroup": "espalda",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Sube hasta neutro, no hiperextender."
+  },
+  {
+    "id": "overhead_press_barbell",
+    "name": "Press militar barra",
+    "muscleGroup": "hombro",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Glúteos y core firmes, barra en línea con orejas arriba."
+  },
+  {
+    "id": "shoulder_press_dumbbell",
+    "name": "Press hombro mancuernas",
+    "muscleGroup": "hombro",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Codos ligeramente al frente, no bloquees con violencia."
+  },
+  {
+    "id": "arnold_press",
+    "name": "Press Arnold",
+    "muscleGroup": "hombro",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Gira palmas durante el movimiento, controlando rotación."
+  },
+  {
+    "id": "lateral_raise_dumbbell",
+    "name": "Elevaciones laterales",
+    "muscleGroup": "hombro",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Codos suaves, lleva a 30-45° delante del torso."
+  },
+  {
+    "id": "front_raise_dumbbell",
+    "name": "Elevaciones frontales",
+    "muscleGroup": "hombro",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Sube hasta hombro, controla bajada."
+  },
+  {
+    "id": "rear_delt_fly_cable",
+    "name": "Pájaros en polea",
+    "muscleGroup": "hombro",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Cruza cables al frente, abre con codos suaves."
+  },
+  {
+    "id": "upright_row_barbell",
+    "name": "Remo al mentón",
+    "muscleGroup": "hombro",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Agarre medio, no eleves más allá de la línea de hombros."
+  },
+  {
+    "id": "barbell_curl",
+    "name": "Curl barra",
+    "muscleGroup": "brazos",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Codos fijos, evita balanceo."
+  },
+  {
+    "id": "dumbbell_curl_alt",
+    "name": "Curl alterno mancuernas",
+    "muscleGroup": "brazos",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Supina al subir, controla al bajar."
+  },
+  {
+    "id": "hammer_curl",
+    "name": "Curl martillo",
+    "muscleGroup": "brazos",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Pulgares arriba, trabaja braquiorradial y braquial."
+  },
+  {
+    "id": "preacher_curl",
+    "name": "Curl en banco Scott",
+    "muscleGroup": "brazos",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "intermedio",
+    "notes": "No bloquees abajo, controla rango."
+  },
+  {
+    "id": "tricep_pushdown_cable",
+    "name": "Jalón tríceps en polea",
+    "muscleGroup": "brazos",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Codos pegados, extiende sin balancear hombro."
+  },
+  {
+    "id": "tricep_overhead_extension_dumbbell",
+    "name": "Extensión tríceps sobre la cabeza",
+    "muscleGroup": "brazos",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Codos juntos, controla el arco detrás de la cabeza."
+  },
+  {
+    "id": "skullcrusher_ez",
+    "name": "Press francés (skullcrusher)",
+    "muscleGroup": "brazos",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "intermedio",
+    "notes": "Barra EZ hacia la frente, sin separar codos."
+  },
+  {
+    "id": "close_grip_bench_press",
+    "name": "Press banca agarre cerrado",
+    "muscleGroup": "brazos",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Agarre estrecho, énfasis en tríceps."
+  },
+  {
+    "id": "bench_dips",
+    "name": "Fondos en banco",
+    "muscleGroup": "brazos",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Cadera cerca del banco, baja hasta 90° de codo."
+  },
+  {
+    "id": "squat_back",
+    "name": "Sentadilla trasera",
+    "muscleGroup": "pierna",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Profundidad segura, rodillas siguen la punta del pie."
+  },
+  {
+    "id": "squat_front",
+    "name": "Sentadilla frontal",
+    "muscleGroup": "pierna",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Codos altos, tronco erguido."
+  },
+  {
+    "id": "leg_press",
+    "name": "Prensa de piernas",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "No bloquees rodillas, recorrido controlado."
+  },
+  {
+    "id": "split_squat_bulgarian",
+    "name": "Sentadilla búlgara",
+    "muscleGroup": "pierna",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Torso ligeramente inclinado, rodilla no se colapsa hacia adentro."
+  },
+  {
+    "id": "lunge_walking",
+    "name": "Zancadas caminando",
+    "muscleGroup": "pierna",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Paso largo, rodilla trasera al suelo con control."
+  },
+  {
+    "id": "leg_extension",
+    "name": "Extensión de cuádriceps",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Ajusta eje a la rodilla, sube sin impulso."
+  },
+  {
+    "id": "leg_curl_lying",
+    "name": "Curl femoral tumbado",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Cadera pegada al banco, controla la bajada."
+  },
+  {
+    "id": "calf_raise_standing",
+    "name": "Elevación de gemelos de pie",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Pausa arriba y abajo, rango completo."
+  },
+  {
+    "id": "calf_raise_seated",
+    "name": "Elevación de sóleo sentado",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Enfoca sóleo, recorrido controlado."
+  },
+  {
+    "id": "hip_thrust_barbell",
+    "name": "Hip thrust barra",
+    "muscleGroup": "pierna",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Barra en cadera, pausa y aprieta glúteo arriba."
+  },
+  {
+    "id": "glute_bridge",
+    "name": "Puente de glúteo",
+    "muscleGroup": "pierna",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Empuja desde talones, no sobreextender lumbar."
+  },
+  {
+    "id": "step_up",
+    "name": "Step-up",
+    "muscleGroup": "pierna",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "notes": "Empuja con la pierna de apoyo, controla la bajada."
+  },
+  {
+    "id": "adductor_machine",
+    "name": "Aductor en máquina",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Movimientos cortos y controlados."
+  },
+  {
+    "id": "abductor_machine",
+    "name": "Abductor en máquina",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "No uses impulso, mantén tensión."
+  },
+  {
+    "id": "plank",
+    "name": "Plancha",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Cadera neutra, empuja el suelo con antebrazos."
+  },
+  {
+    "id": "hanging_leg_raise",
+    "name": "Elevación de piernas colgado",
+    "muscleGroup": "core",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "intermedio",
+    "notes": "Evita balanceo, sube con control."
+  },
+  {
+    "id": "crunch",
+    "name": "Crunch",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Flexiona columna alta, no tires del cuello."
+  },
+  {
+    "id": "cable_woodchop",
+    "name": "Woodchop en polea",
+    "muscleGroup": "core",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "notes": "Gira tronco con control, cadera estable."
+  },
+  {
+    "id": "russian_twist",
+    "name": "Russian twist",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "notes": "Espalda neutra, gira sin colapsar lumbar."
+  },
+  {
+    "id": "ab_wheel_rollout",
+    "name": "Ab wheel rollout",
+    "muscleGroup": "core",
+    "equipment": "rueda",
+    "type": "isolation",
+    "level": "avanzado",
+    "notes": "Mantén cadera en retroversión, rango según control."
+  },
+  {
+    "id": "farmer_walk",
+    "name": "Paseo del granjero",
+    "muscleGroup": "core",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "intermedio",
+    "notes": "Postura erguida, pasos cortos, agarre fuerte."
+  },
+
+  {
+    "id": "bench_press_decline_barbell",
+    "name": "Press banca declinado barra",
+    "muscleGroup": "pecho",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["decline bench press"],
+    "notes": "Banco declinado, baja controlado al pecho bajo, sin rebotes."
+  },
+  {
+    "id": "bench_press_decline_dumbbell",
+    "name": "Press declinado mancuernas",
+    "muscleGroup": "pecho",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["decline dumbbell press"],
+    "notes": "Muñecas neutras, controla la bajada y no choques mancuernas."
+  },
+  {
+    "id": "bench_press_machine_incline",
+    "name": "Press inclinado en máquina",
+    "muscleGroup": "pecho",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["incline machine press"],
+    "notes": "Ajusta asiento para empujar hacia el pecho alto, sin encoger hombros."
+  },
+  {
+    "id": "bench_press_machine_decline",
+    "name": "Press declinado en máquina",
+    "muscleGroup": "pecho",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["decline machine press"],
+    "notes": "Recorrido controlado, no bloquees codos con violencia."
+  },
+  {
+    "id": "pec_deck",
+    "name": "Pec deck (mariposa)",
+    "muscleGroup": "pecho",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["mariposa máquina"],
+    "notes": "Hombros abajo, junta controlando sin perder tensión."
+  },
+  {
+    "id": "cable_crossover_high_to_low",
+    "name": "Cruce de poleas alto a bajo",
+    "muscleGroup": "pecho",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["high to low crossover"],
+    "notes": "Manos hacia la cadera, tensión constante y sin arquear lumbar."
+  },
+  {
+    "id": "cable_crossover_low_to_high",
+    "name": "Cruce de poleas bajo a alto",
+    "muscleGroup": "pecho",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["low to high crossover"],
+    "notes": "Sube hacia el pecho alto, codos suaves, controla el estiramiento."
+  },
+  {
+    "id": "push_up_incline",
+    "name": "Flexiones inclinadas",
+    "muscleGroup": "pecho",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["incline push-up"],
+    "notes": "Manos elevadas en banco/cajón, cuerpo alineado, baja con control."
+  },
+  {
+    "id": "push_up_decline",
+    "name": "Flexiones declinadas",
+    "muscleGroup": "pecho",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["decline push-up"],
+    "notes": "Pies elevados, core firme, evita colapsar la zona lumbar."
+  },
+  {
+    "id": "push_up_wide",
+    "name": "Flexiones agarre ancho",
+    "muscleGroup": "pecho",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["wide push-up"],
+    "notes": "Manos algo más abiertas, controla hombros y no rebotes abajo."
+  },
+  {
+    "id": "dumbbell_pullover",
+    "name": "Pullover con mancuerna",
+    "muscleGroup": "pecho",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["pullover dumbbell"],
+    "notes": "Codos ligeramente flexionados, baja hasta estirar sin dolor de hombro."
+  },
+
+  {
+    "id": "assisted_pull_up",
+    "name": "Dominadas asistidas",
+    "muscleGroup": "espalda",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["assisted pull-up"],
+    "notes": "Controla la bajada y evita balanceos; pecho hacia la barra."
+  },
+  {
+    "id": "pull_up_neutral",
+    "name": "Dominadas agarre neutro",
+    "muscleGroup": "espalda",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["neutral grip pull-up"],
+    "notes": "Agarre neutro, sube sin balanceo y baja controlado."
+  },
+  {
+    "id": "inverted_row",
+    "name": "Remo invertido",
+    "muscleGroup": "espalda",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["bodyweight row"],
+    "notes": "Cuerpo recto, tira llevando el pecho a la barra con control."
+  },
+  {
+    "id": "lat_pulldown_neutral",
+    "name": "Jalón al pecho agarre neutro",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["neutral grip pulldown"],
+    "notes": "Hombros abajo, codos hacia las costillas, sin balanceo."
+  },
+  {
+    "id": "lat_pulldown_reverse_grip",
+    "name": "Jalón al pecho agarre supino",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["reverse grip pulldown"],
+    "notes": "Agarre supino, codos cerca del torso, controla el final."
+  },
+  {
+    "id": "straight_arm_pulldown",
+    "name": "Jalón de brazos rectos",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["straight-arm pulldown"],
+    "notes": "Brazos casi rectos, mueve desde dorsal, sin encoger trapecio."
+  },
+  {
+    "id": "one_arm_lat_pulldown",
+    "name": "Jalón unilateral en polea",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["one-arm lat pulldown"],
+    "notes": "Tira hacia la cadera, torso estable, pausa abajo."
+  },
+  {
+    "id": "cable_row_wide_grip",
+    "name": "Remo en polea agarre ancho",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["wide grip cable row"],
+    "notes": "Pecho alto, retrae escápulas; evita echarte hacia atrás."
+  },
+  {
+    "id": "cable_row_single_arm",
+    "name": "Remo en polea a una mano",
+    "muscleGroup": "espalda",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["single-arm cable row"],
+    "notes": "Tira hacia la cadera, controla rotación del tronco."
+  },
+  {
+    "id": "machine_row",
+    "name": "Remo en máquina",
+    "muscleGroup": "espalda",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["machine row"],
+    "notes": "No encoger hombros, aprieta escápulas al final del recorrido."
+  },
+  {
+    "id": "chest_supported_row_dumbbell",
+    "name": "Remo con pecho apoyado (mancuernas)",
+    "muscleGroup": "espalda",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["chest supported row"],
+    "notes": "Banco inclinado, pecho apoyado, evita tirar con lumbar."
+  },
+  {
+    "id": "barbell_row_bent_over",
+    "name": "Remo con barra inclinado",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["bent-over row"],
+    "notes": "Cadera atrás, espalda neutra, barra hacia el ombligo."
+  },
+  {
+    "id": "barbell_row_yates",
+    "name": "Remo Yates",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["yates row"],
+    "notes": "Torso menos inclinado, barra hacia abdomen bajo, controla lumbar."
+  },
+  {
+    "id": "shrug_barbell",
+    "name": "Encogimientos con barra",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["barbell shrug"],
+    "notes": "Sube hombros recto arriba, pausa, sin rodar hombros."
+  },
+  {
+    "id": "shrug_dumbbell",
+    "name": "Encogimientos con mancuernas",
+    "muscleGroup": "espalda",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["dumbbell shrug"],
+    "notes": "Cuello largo, pausa arriba, controla el descenso."
+  },
+  {
+    "id": "deadlift_sumo",
+    "name": "Peso muerto sumo",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["sumo deadlift"],
+    "notes": "Apertura amplia, rodillas afuera, barra pegada, empuja el suelo."
+  },
+  {
+    "id": "deadlift_trap_bar",
+    "name": "Peso muerto con barra hexagonal",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["trap bar deadlift"],
+    "notes": "Mantén espalda neutra, empuja con piernas, controla la bajada."
+  },
+  {
+    "id": "good_morning_barbell",
+    "name": "Good morning con barra",
+    "muscleGroup": "espalda",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "avanzado",
+    "aliases": ["good morning"],
+    "notes": "Bisagra de cadera, espalda neutra, rango según control y movilidad."
+  },
+
+  {
+    "id": "shoulder_press_machine",
+    "name": "Press de hombro en máquina",
+    "muscleGroup": "hombro",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["machine shoulder press"],
+    "notes": "Ajusta asiento para empujar cómodo; evita elevar hombros."
+  },
+  {
+    "id": "lateral_raise_cable",
+    "name": "Elevaciones laterales en polea",
+    "muscleGroup": "hombro",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["cable lateral raise"],
+    "notes": "Tensión constante, brazo algo por delante del torso."
+  },
+  {
+    "id": "lateral_raise_machine",
+    "name": "Elevaciones laterales en máquina",
+    "muscleGroup": "hombro",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["machine lateral raise"],
+    "notes": "Sube hasta lo cómodo, baja controlado sin impulso."
+  },
+  {
+    "id": "front_raise_cable",
+    "name": "Elevaciones frontales en polea",
+    "muscleGroup": "hombro",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["cable front raise"],
+    "notes": "Sube hasta la línea del hombro, evitar balanceo."
+  },
+  {
+    "id": "rear_delt_pec_deck",
+    "name": "Deltoide posterior en máquina (peck-deck inverso)",
+    "muscleGroup": "hombro",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["reverse pec deck"],
+    "notes": "Abre con control, evita encoger trapecio."
+  },
+  {
+    "id": "rear_delt_fly_incline_dumbbell",
+    "name": "Pájaros inclinado con mancuernas",
+    "muscleGroup": "hombro",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["incline rear delt fly"],
+    "notes": "Pecho apoyado si puedes, abre sin subir hombros."
+  },
+  {
+    "id": "reverse_fly_cable",
+    "name": "Aperturas inversas en polea",
+    "muscleGroup": "hombro",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["cable reverse fly"],
+    "notes": "Cruza cables, abre controlado, pausa atrás."
+  },
+  {
+    "id": "external_rotation_cable",
+    "name": "Rotación externa en polea",
+    "muscleGroup": "hombro",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["external rotation"],
+    "notes": "Codo pegado al costado, rotación lenta y sin dolor."
+  },
+  {
+    "id": "internal_rotation_cable",
+    "name": "Rotación interna en polea",
+    "muscleGroup": "hombro",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["internal rotation"],
+    "notes": "Codo pegado al torso, controla el rango sin compensar."
+  },
+  {
+    "id": "pike_push_up",
+    "name": "Flexiones pike",
+    "muscleGroup": "hombro",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["pike push-up"],
+    "notes": "Cadera alta, baja la cabeza entre manos, core firme."
+  },
+
+  {
+    "id": "ez_bar_curl",
+    "name": "Curl barra EZ",
+    "muscleGroup": "brazos",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["ez bar curl"],
+    "notes": "Codos fijos, evita balanceo, controla la excéntrica."
+  },
+  {
+    "id": "incline_dumbbell_curl",
+    "name": "Curl inclinado con mancuernas",
+    "muscleGroup": "brazos",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["incline curl"],
+    "notes": "Estira abajo sin perder control, hombros atrás."
+  },
+  {
+    "id": "concentration_curl",
+    "name": "Curl concentración",
+    "muscleGroup": "brazos",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["concentration curl"],
+    "notes": "Codo apoyado, sube lento, baja más lento aún."
+  },
+  {
+    "id": "spider_curl",
+    "name": "Curl spider",
+    "muscleGroup": "brazos",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["spider curl"],
+    "notes": "Apoya pecho en banco inclinado, codos estables."
+  },
+  {
+    "id": "cable_curl",
+    "name": "Curl en polea",
+    "muscleGroup": "brazos",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["cable curl"],
+    "notes": "Tensión constante, evita mover hombros y mantén codos fijos."
+  },
+  {
+    "id": "cable_hammer_curl_rope",
+    "name": "Curl martillo en polea (cuerda)",
+    "muscleGroup": "brazos",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["rope hammer curl"],
+    "notes": "Pulgares arriba, controla la bajada, sin balanceo."
+  },
+  {
+    "id": "reverse_curl_barbell",
+    "name": "Curl inverso con barra",
+    "muscleGroup": "brazos",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["reverse curl"],
+    "notes": "Agarre prono, muñecas firmes, sube sin impulso."
+  },
+  {
+    "id": "wrist_curl_barbell",
+    "name": "Curl de muñeca con barra",
+    "muscleGroup": "brazos",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["wrist curl"],
+    "notes": "Antebrazos apoyados, mueve solo la muñeca."
+  },
+  {
+    "id": "wrist_extension_barbell",
+    "name": "Extensión de muñeca con barra",
+    "muscleGroup": "brazos",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["wrist extension"],
+    "notes": "Recorrido corto y controlado, sin dolor en muñeca."
+  },
+  {
+    "id": "tricep_pushdown_rope",
+    "name": "Jalón de tríceps cuerda",
+    "muscleGroup": "brazos",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["rope pushdown"],
+    "notes": "Codos pegados, separa la cuerda abajo, sin mover hombros."
+  },
+  {
+    "id": "tricep_pushdown_vbar",
+    "name": "Jalón de tríceps agarre V",
+    "muscleGroup": "brazos",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["v-bar pushdown"],
+    "notes": "Extiende completo sin balanceo, controla la excéntrica."
+  },
+  {
+    "id": "tricep_overhead_extension_rope",
+    "name": "Extensión de tríceps overhead cuerda",
+    "muscleGroup": "brazos",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["overhead rope extension"],
+    "notes": "Codos juntos, estira atrás con control, no arquees lumbar."
+  },
+  {
+    "id": "tricep_extension_cable_single_arm",
+    "name": "Extensión de tríceps en polea a una mano",
+    "muscleGroup": "brazos",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["single-arm tricep pushdown"],
+    "notes": "Codo fijo, recorrido limpio, pausa abajo."
+  },
+  {
+    "id": "tricep_kickback",
+    "name": "Patada de tríceps",
+    "muscleGroup": "brazos",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["tricep kickback"],
+    "notes": "Brazo pegado al torso, extiende sin mover el hombro."
+  },
+  {
+    "id": "skullcrusher_dumbbell",
+    "name": "Skullcrusher con mancuernas",
+    "muscleGroup": "brazos",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["dumbbell skullcrusher"],
+    "notes": "Codos estables, baja hacia la cabeza sin abrir codos."
+  },
+  {
+    "id": "diamond_push_up",
+    "name": "Flexiones diamante",
+    "muscleGroup": "brazos",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["diamond push-up"],
+    "notes": "Manos juntas, codos cerca, core firme."
+  },
+  {
+    "id": "close_grip_push_up",
+    "name": "Flexiones agarre cerrado",
+    "muscleGroup": "brazos",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["close-grip push-up"],
+    "notes": "Manos a ancho de hombro o menos, codos pegados."
+  },
+  {
+    "id": "dips_triceps",
+    "name": "Fondos en paralelas (tríceps)",
+    "muscleGroup": "brazos",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["tricep dips"],
+    "notes": "Torso más vertical, codos atrás, rango controlado."
+  },
+
+  {
+    "id": "goblet_squat",
+    "name": "Sentadilla goblet",
+    "muscleGroup": "pierna",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["goblet squat"],
+    "notes": "Peso pegado al pecho, rodillas siguen la punta del pie."
+  },
+  {
+    "id": "hack_squat_machine",
+    "name": "Sentadilla hack en máquina",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["hack squat"],
+    "notes": "Recorrido controlado, no bloquees rodillas."
+  },
+  {
+    "id": "squat_multipower",
+    "name": "Sentadilla en multipower",
+    "muscleGroup": "pierna",
+    "equipment": "barra",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["smith squat"],
+    "notes": "Colocación estable, evita que la cadera se meta al subir."
+  },
+  {
+    "id": "leg_press_single_leg",
+    "name": "Prensa de piernas unilateral",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["single-leg leg press"],
+    "notes": "Controla rodilla y cadera; no permitas que colapse hacia dentro."
+  },
+  {
+    "id": "lunge_reverse",
+    "name": "Zancadas hacia atrás",
+    "muscleGroup": "pierna",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["reverse lunge"],
+    "notes": "Paso atrás, torso estable, baja con control."
+  },
+  {
+    "id": "lunge_stationary",
+    "name": "Zancadas estáticas",
+    "muscleGroup": "pierna",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["stationary lunge"],
+    "notes": "Mantén base estable, sube sin impulso."
+  },
+  {
+    "id": "step_down",
+    "name": "Step-down",
+    "muscleGroup": "pierna",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["step down"],
+    "notes": "Baja controlado desde un cajón, rodilla estable y sin colapsar."
+  },
+  {
+    "id": "glute_kickback_cable",
+    "name": "Patada de glúteo en polea",
+    "muscleGroup": "pierna",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["glute kickback"],
+    "notes": "Cadera estable, aprieta arriba, sin arquear lumbar."
+  },
+  {
+    "id": "pull_through_cable",
+    "name": "Pull-through en polea",
+    "muscleGroup": "pierna",
+    "equipment": "polea",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["cable pull-through"],
+    "notes": "Bisagra de cadera, empuja glúteo arriba, no hiperextender lumbar."
+  },
+  {
+    "id": "hip_thrust_machine",
+    "name": "Hip thrust en máquina",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["machine hip thrust"],
+    "notes": "Pausa arriba, controla la bajada, barbilla ligeramente metida."
+  },
+  {
+    "id": "hip_thrust_single_leg",
+    "name": "Hip thrust a una pierna",
+    "muscleGroup": "pierna",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["single-leg hip thrust"],
+    "notes": "Cadera nivelada, aprieta glúteo, evita rotar."
+  },
+  {
+    "id": "glute_bridge_single_leg",
+    "name": "Puente de glúteo a una pierna",
+    "muscleGroup": "pierna",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["single-leg glute bridge"],
+    "notes": "Empuja desde talón, pelvis estable, sube hasta neutro."
+  },
+  {
+    "id": "leg_curl_seated",
+    "name": "Curl femoral sentado",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["seated leg curl"],
+    "notes": "Cadera pegada, controla la bajada, pausa en el pico."
+  },
+  {
+    "id": "glute_ham_raise",
+    "name": "Glute-ham raise",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "compound",
+    "level": "avanzado",
+    "aliases": ["GHR"],
+    "notes": "Control total, no hiperextender lumbar, rango según fuerza."
+  },
+  {
+    "id": "nordic_curl",
+    "name": "Nordic curl",
+    "muscleGroup": "pierna",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "avanzado",
+    "aliases": ["nordic hamstring curl"],
+    "notes": "Baja lento, usa asistencia si hace falta, protege rodillas."
+  },
+  {
+    "id": "calf_raise_donkey",
+    "name": "Elevación de gemelos donkey",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["donkey calf raise"],
+    "notes": "Rango completo, pausa arriba y abajo."
+  },
+  {
+    "id": "calf_raise_leg_press",
+    "name": "Gemelos en prensa",
+    "muscleGroup": "pierna",
+    "equipment": "máquina",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["leg press calf raise"],
+    "notes": "Solo tobillo; estira abajo y pausa arriba."
+  },
+  {
+    "id": "tibialis_raise",
+    "name": "Elevación de tibial anterior",
+    "muscleGroup": "pierna",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["tibialis raise"],
+    "notes": "Sube punta del pie, controla la bajada, sin rebotes."
+  },
+  {
+    "id": "hip_abduction_cable",
+    "name": "Abducción de cadera en polea",
+    "muscleGroup": "pierna",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["cable hip abduction"],
+    "notes": "Pelvis estable, movimiento limpio, evita girar el tronco."
+  },
+  {
+    "id": "hip_adduction_cable",
+    "name": "Aducción de cadera en polea",
+    "muscleGroup": "pierna",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["cable hip adduction"],
+    "notes": "Cruza con control, sin inclinarte para hacer trampa."
+  },
+
+  {
+    "id": "side_plank",
+    "name": "Plancha lateral",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["side plank"],
+    "notes": "Cuerpo en línea, cadera alta, hombro estable."
+  },
+  {
+    "id": "dead_bug",
+    "name": "Dead bug",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["bicho muerto"],
+    "notes": "Lumbar pegada al suelo, alterna brazo/pierna sin arquear."
+  },
+  {
+    "id": "bird_dog",
+    "name": "Bird dog",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["perro de caza"],
+    "notes": "Extiende contralateral, pelvis estable, pausa al final."
+  },
+  {
+    "id": "pallof_press",
+    "name": "Press Pallof",
+    "muscleGroup": "core",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["anti-rotación"],
+    "notes": "Resiste el giro, core firme, exhala al extender."
+  },
+  {
+    "id": "cable_crunch",
+    "name": "Crunch en polea",
+    "muscleGroup": "core",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["cable crunch"],
+    "notes": "Flexiona columna, caderas quietas, no tires con brazos."
+  },
+  {
+    "id": "reverse_crunch",
+    "name": "Reverse crunch",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["crunch inverso"],
+    "notes": "Eleva pelvis suave, controla la bajada, sin balanceos."
+  },
+  {
+    "id": "hanging_knee_raise",
+    "name": "Elevación de rodillas colgado",
+    "muscleGroup": "core",
+    "equipment": "barra",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["hanging knee raise"],
+    "notes": "Sin balanceo, sube rodillas con control."
+  },
+  {
+    "id": "bicycle_crunch",
+    "name": "Bicycle crunch",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["crunch bicicleta"],
+    "notes": "Gira controlado, sin tirar del cuello, mantén lumbar estable."
+  },
+  {
+    "id": "hollow_body_hold",
+    "name": "Hollow body hold",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["hollow hold"],
+    "notes": "Lumbar pegada al suelo, tensión constante, respira sin perder forma."
+  },
+  {
+    "id": "side_bend_dumbbell",
+    "name": "Flexión lateral con mancuerna",
+    "muscleGroup": "core",
+    "equipment": "mancuernas",
+    "type": "isolation",
+    "level": "principiante",
+    "aliases": ["dumbbell side bend"],
+    "notes": "Sin rotar, recorrido cómodo, controla el torso."
+  },
+  {
+    "id": "side_bend_cable",
+    "name": "Flexión lateral en polea",
+    "muscleGroup": "core",
+    "equipment": "polea",
+    "type": "isolation",
+    "level": "intermedio",
+    "aliases": ["cable side bend"],
+    "notes": "Tensión constante, evita compensar con hombros."
+  },
+  {
+    "id": "suitcase_carry",
+    "name": "Suitcase carry",
+    "muscleGroup": "core",
+    "equipment": "mancuernas",
+    "type": "compound",
+    "level": "intermedio",
+    "aliases": ["paseo maleta"],
+    "notes": "Camina erguido, evita inclinarte, core firme."
+  },
+  {
+    "id": "mountain_climber",
+    "name": "Mountain climbers",
+    "muscleGroup": "core",
+    "equipment": "peso corporal",
+    "type": "compound",
+    "level": "principiante",
+    "aliases": ["escaladores"],
+    "notes": "Cadera estable, ritmo controlado, no balancear hombros."
+  }
+]

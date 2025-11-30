@@ -1,0 +1,218 @@
+{
+  "barbell_curl": [
+    "Close_grip_standing_bicep_curls_with_barbell_1.svg",
+    "Close_grip_standing_bicep_curls_with_barbell_2.svg"
+  ],
+  "dumbbell_curl_alt": [
+    "Alternating_bicep_curl_with_dumbbell_1.svg",
+    "Alternating_bicep_curl_with_dumbbell_2.svg"
+  ],
+  "ab_wheel_rollout": [
+    "Ab_rollout_on_knees_with_barbell_1.svg",
+    "Ab_rollout_on_knees_with_barbell_2.svg"
+  ],
+  "bicycle_crunch": [
+    "Air_bike_1.svg",
+    "Air_bike_2.svg"
+  ],
+  "bench_press_barbell": [
+    "Close_grip_barbell_bench_press_1.svg",
+    "Close_grip_barbell_bench_press_2.svg"
+  ],
+  "bench_press_incline_barbell": [
+    "Close_grip_barbell_bench_press_1.svg",
+    "Close_grip_barbell_bench_press_2.svg"
+  ],
+  "bench_press_dumbbell_flat": [
+    "Bench_press_dumbbell_1.svg",
+    "Bench_press_dumbbell_2.svg"
+  ],
+  "bench_press_dumbbell_incline": [
+    "Dumbbell_incline_bench_press_1.svg",
+    "Dumbbell_incline_bench_press_2.svg"
+  ],
+  "dips_chest": [
+    "Chest_dips_1.svg",
+    "Chest_dips_2.svg"
+  ],
+  "push_up": [
+    "Bosu_ball_push_up_1.svg",
+    "Bosu_ball_push_up_2.svg"
+  ],
+  "chin_up": [
+    "Wide_grip_chin_up_1.svg",
+    "Wide_grip_chin_up_2.svg"
+  ],
+  "dumbbell_row_single_arm": [
+    "Single_arm_supinated_triceps_extension_with_dumbbell_1.svg",
+    "Single_arm_supinated_triceps_extension_with_dumbbell_2.svg"
+  ],
+  "shoulder_press_dumbbell": [
+    "Dumbbell_shoulder_press_1.svg",
+    "Dumbbell_shoulder_press_2.svg"
+  ],
+  "arnold_press": [
+    "Arnold_press_1.svg",
+    "Arnold_press_2.svg"
+  ],
+  "front_raise_dumbbell": [
+    "Front_dumbbell_raise_1.svg",
+    "Front_dumbbell_raise_2.svg"
+  ],
+  "hammer_curl": [
+    "Alternating_hammer_curl_with_dumbbell_1.svg",
+    "Alternating_hammer_curl_with_dumbbell_2.svg"
+  ],
+  "preacher_curl": [
+    "Preacher_curl_with_barbell_1.svg",
+    "Preacher_curl_with_barbell_2.svg"
+  ],
+  "tricep_pushdown_cable": [
+    "Triceps_pushdown_with_cable_1.svg",
+    "Triceps_pushdown_with_cable_2.svg"
+  ],
+  "tricep_overhead_extension_dumbbell": [
+    "Bent_over_one_arm_triceps_extension_with_dumbbell_1.svg",
+    "Bent_over_one_arm_triceps_extension_with_dumbbell_2.svg"
+  ],
+  "close_grip_bench_press": [
+    "Close_grip_barbell_bench_press_1.svg",
+    "Close_grip_barbell_bench_press_2.svg"
+  ],
+  "bench_dips": [
+    "Bench_dips_1.svg",
+    "Bench_dips_2.svg"
+  ],
+  "squat_front": [
+    "Front_squat_with_barbell_1.svg",
+    "Front_squat_with_barbell_2.svg"
+  ],
+  "leg_press": [
+    "Calves_press_on_leg_machine_1.svg",
+    "Calves_press_on_leg_machine_2.svg"
+  ],
+  "leg_curl_lying": [
+    "Lying_leg_curl_machine_1.svg",
+    "Lying_leg_curl_machine_2.svg"
+  ],
+  "calf_raise_standing": [
+    "Seated_calf_raise_using_machine_1.svg",
+    "Seated_calf_raise_using_machine_2.svg"
+  ],
+  "calf_raise_seated": [
+    "Seated_calf_raise_using_machine_1.svg",
+    "Seated_calf_raise_using_machine_2.svg"
+  ],
+  "step_up": [
+    "Step_up_single_leg_balance_with_bicep_curl_using_dumbbells_1.svg",
+    "Step_up_single_leg_balance_with_bicep_curl_using_dumbbells_2.svg"
+  ],
+  "bench_press_decline_barbell": [
+    "Decline_barbell_bench_press_1.svg",
+    "Decline_barbell_bench_press_2.svg"
+  ],
+  "bench_press_decline_dumbbell": [
+    "Decline_dumbbell_bench_press_1.svg",
+    "Decline_dumbbell_bench_press_2.svg"
+  ],
+  "bench_press_machine_incline": [
+    "Smith_machine_incline_bench_press_1.svg",
+    "Smith_machine_incline_bench_press_2.svg"
+  ],
+  "bench_press_machine_decline": [
+    "Machine_bench_press_1.svg",
+    "Machine_bench_press_2.svg"
+  ],
+  "dumbbell_pullover": [
+    "Dumbbell_bent_arm_pullover_1.svg",
+    "Dumbbell_bent_arm_pullover_2.svg"
+  ],
+  "one_arm_lat_pulldown": [
+    "One_arm_low_pulley_triceps_extension_with_cable_1.svg",
+    "One_arm_low_pulley_triceps_extension_with_cable_2.svg"
+  ],
+  "machine_row": [
+    "Smith_machine_rear_deltoid_row_1.svg",
+    "Smith_machine_rear_deltoid_row_2.svg"
+  ],
+  "barbell_row_bent_over": [
+    "Reverse_grips_bent_over_barbell_rows_1.svg",
+    "Reverse_grips_bent_over_barbell_rows_2.svg"
+  ],
+  "shoulder_press_machine": [
+    "Seated_shoulder_press_machine_1.svg",
+    "Seated_shoulder_press_machine_2.svg"
+  ],
+  "lateral_raise_cable": [
+    "Seated_rear_lateral_cable_raise_1.svg",
+    "Seated_rear_lateral_cable_raise_2.svg"
+  ],
+  "internal_rotation_cable": [
+    "Internal_cable_rotation_1.svg",
+    "Internal_cable_rotation_2.svg"
+  ],
+  "ez_bar_curl": [
+    "Close_grip_ez_bar_curl_with_barbell_1.svg",
+    "Close_grip_ez_bar_curl_with_barbell_2.svg"
+  ],
+  "incline_dumbbell_curl": [
+    "Alternating_incline_curl_with_dumbbell_1.svg",
+    "Alternating_incline_curl_with_dumbbell_2.svg"
+  ],
+  "cable_curl": [
+    "Lying_bicep_cable_curl_1.svg",
+    "Lying_bicep_cable_curl_2.svg"
+  ],
+  "cable_hammer_curl_rope": [
+    "Hammer_curls_with_rope_and_cable_1.svg",
+    "Hammer_curls_with_rope_and_cable_2.svg"
+  ],
+  "tricep_pushdown_rope": [
+    "Triceps_pushdown_with_rope_and_cable_1.svg",
+    "Triceps_pushdown_with_rope_and_cable_2.svg"
+  ],
+  "tricep_pushdown_vbar": [
+    "Triceps_pushdown_with_v_bar_and_cable_1.svg",
+    "Triceps_pushdown_with_v_bar_and_cable_2.svg"
+  ],
+  "tricep_overhead_extension_rope": [
+    "One_arm_tricep_extension_with_cable_1.svg",
+    "One_arm_tricep_extension_with_cable_2.svg"
+  ],
+  "tricep_extension_cable_single_arm": [
+    "One_arm_tricep_extension_with_cable_1.svg",
+    "One_arm_tricep_extension_with_cable_2.svg"
+  ],
+  "hack_squat_machine": [
+    "Hack_squat_machine_1.svg"
+  ],
+  "leg_press_single_leg": [
+    "Calves_press_on_leg_machine_1.svg",
+    "Calves_press_on_leg_machine_2.svg"
+  ],
+  "leg_curl_seated": [
+    "Seated_leg_curl_1.svg",
+    "Seated_leg_curl_2.svg"
+  ],
+  "calf_raise_donkey": [
+    "Seated_calf_raise_using_machine_1.svg",
+    "Seated_calf_raise_using_machine_2.svg"
+  ],
+  "calf_raise_leg_press": [
+    "Calves_press_on_leg_machine_1.svg",
+    "Calves_press_on_leg_machine_2.svg"
+  ],
+  "side_plank": [
+    "Side_plank_1.svg",
+    "Side_plank_2.svg"
+  ],
+  "cable_crunch": [
+    "Seated_ab_crunch_with_cable_1.svg",
+    "Seated_ab_crunch_with_cable_2.svg"
+  ],
+  "side_bend_dumbbell": [
+    "Side_bend_with_dumbbell_1.svg",
+    "Side_bend_with_dumbbell_2.svg"
+  ]
+}
+
