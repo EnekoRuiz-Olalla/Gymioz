@@ -24,3 +24,10 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Evita el zoom automático de Safari iOS al enfocar inputs (font >=16px) */
+input,
+textarea,
+select {
+  font-size: 16px;
+}

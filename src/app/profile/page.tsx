@@ -9,13 +9,13 @@ import { doc, getDoc, setDoc } from "firebase/firestore";
 import { useRouter } from "next/navigation";
 
 export default function Profile() {
-const { user } = useAuth();
-const router = useRouter();
-type UserDoc = {
-  weightKg?: number | null;
-  heightCm?: number | null;
-  photoURL?: string | null;
-};
+  const { user } = useAuth();
+  const router = useRouter();
+  type UserDoc = {
+    weightKg?: number | null;
+    heightCm?: number | null;
+    photoURL?: string | null;
+  };
   const [photo, setPhoto] = useState("");
   const [weight, setWeight] = useState("");
   const [height, setHeight] = useState("");
@@ -95,7 +95,7 @@ type UserDoc = {
           <div className="flex items-center gap-3">
             <div className="relative h-12 w-12 overflow-hidden rounded-2xl border border-emerald-400/60 bg-emerald-800/50 shadow-lg shadow-emerald-900/50">
               <Image
-                src="/gymioz-appicon.jpg"
+                src="/logo1.png"
                 alt="Gymioz"
                 fill
                 sizes="48px"
@@ -107,7 +107,9 @@ type UserDoc = {
               <p className="text-xs uppercase tracking-[0.2em] text-emerald-200">
                 Perfil
               </p>
-              <h1 className="text-xl font-extrabold text-white sm:text-2xl">Gymioz</h1>
+              <h1 className="text-xl font-extrabold text-white sm:text-2xl">
+                Gymioz
+              </h1>
             </div>
           </div>
           <button
@@ -169,7 +171,7 @@ type UserDoc = {
                   {user?.email ?? "Sin email"}
                 </p>
               </div>
-          </div>
+            </div>
           </div>
 
           <div className="mt-4 flex flex-wrap gap-2 text-xs text-gray-700">
@@ -191,7 +193,9 @@ type UserDoc = {
           {editingMetrics && (
             <div className="mt-3 grid grid-cols-2 gap-3">
               <div>
-                <label className="text-sm font-medium text-gray-700">Peso (kg)</label>
+                <label className="text-sm font-medium text-gray-700">
+                  Peso (kg)
+                </label>
                 <input
                   type="number"
                   min={0}
@@ -202,7 +206,9 @@ type UserDoc = {
                 />
               </div>
               <div>
-                <label className="text-sm font-medium text-gray-700">Altura (cm)</label>
+                <label className="text-sm font-medium text-gray-700">
+                  Altura (cm)
+                </label>
                 <input
                   type="number"
                   min={0}

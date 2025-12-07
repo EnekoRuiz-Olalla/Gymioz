@@ -2,7 +2,14 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { collection, deleteDoc, doc, getDocs, orderBy, query } from "firebase/firestore";
+import {
+  collection,
+  deleteDoc,
+  doc,
+  getDocs,
+  orderBy,
+  query,
+} from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import { useAuth } from "@/components/AuthProvider";
 import Image from "next/image";
@@ -18,7 +25,15 @@ import {
 } from "chart.js";
 import { Line } from "react-chartjs-2";
 
-ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, Title, Tooltip, Legend);
+ChartJS.register(
+  CategoryScale,
+  LinearScale,
+  PointElement,
+  LineElement,
+  Title,
+  Tooltip,
+  Legend
+);
 
 type Session = {
   id: string;
@@ -89,7 +104,11 @@ export default function Workouts() {
   function formatDate(ts?: { seconds: number; nanoseconds: number }) {
     if (!ts) return "—";
     const d = new Date(ts.seconds * 1000);
-    return d.toLocaleDateString() + " " + d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    return (
+      d.toLocaleDateString() +
+      " " +
+      d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })
+    );
   }
 
   function formatDuration(sec?: number) {
@@ -122,7 +141,7 @@ export default function Workouts() {
       const ex = s.exercises?.find((e) => e.exerciseId === selectedExercise);
       if (!ex) return;
       const maxWeight = Math.max(
-        ...((ex.sets || []).map((st) => Number(st.weightKg) || 0))
+        ...(ex.sets || []).map((st) => Number(st.weightKg) || 0)
       );
       points.push({
         x: formatDateShort(s.date),
@@ -149,9 +168,11 @@ export default function Workouts() {
   function formatDateShort(ts?: { seconds: number; nanoseconds: number }) {
     if (!ts) return "";
     const d = new Date(ts.seconds * 1000);
-    return d.toLocaleDateString(undefined, { day: "2-digit", month: "2-digit" }) +
+    return (
+      d.toLocaleDateString(undefined, { day: "2-digit", month: "2-digit" }) +
       " " +
-      d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+      d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })
+    );
   }
 
   return (
@@ -161,7 +182,7 @@ export default function Workouts() {
           <div className="flex items-center gap-3">
             <div className="relative h-10 w-10 overflow-hidden rounded-2xl border border-emerald-400/60 bg-emerald-800/50 shadow-lg shadow-emerald-900/50">
               <Image
-                src="/gymioz-appicon.jpg"
+                src="/logo1.png"
                 alt="Gymioz"
                 fill
                 sizes="40px"
@@ -170,7 +191,9 @@ export default function Workouts() {
               />
             </div>
             <div>
-              <p className="text-xs uppercase tracking-[0.2em] text-emerald-200">Historial</p>
+              <p className="text-xs uppercase tracking-[0.2em] text-emerald-200">
+                Historial
+              </p>
               <h1 className="text-xl font-extrabold text-white drop-shadow sm:text-2xl">
                 Mis entrenamientos
               </h1>
@@ -227,7 +250,9 @@ export default function Workouts() {
                     ))}
                   </select>
                 </label>
-                {selectedExercise && chartData && chartData.labels.length > 0 ? (
+                {selectedExercise &&
+                chartData &&
+                chartData.labels.length > 0 ? (
                   <div className="rounded-xl bg-emerald-50 p-3 ring-1 ring-emerald-100">
                     <Line
                       data={chartData}
@@ -302,7 +327,9 @@ export default function Workouts() {
 
                 <div className="mt-2">
                   <button
-                    onClick={() => setExpandedId(expandedId === s.id ? null : s.id)}
+                    onClick={() =>
+                      setExpandedId(expandedId === s.id ? null : s.id)
+                    }
                     className="text-sm font-semibold text-emerald-700 hover:underline"
                     type="button"
                   >
@@ -312,7 +339,7 @@ export default function Workouts() {
 
                 {expandedId === s.id && (
                   <div className="mt-3 space-y-2 rounded-xl bg-emerald-50 p-3 ring-1 ring-emerald-100">
-                    {(s.exercises && s.exercises.length > 0) ? (
+                    {s.exercises && s.exercises.length > 0 ? (
                       s.exercises.map((ex, idx) => (
                         <div
                           key={`${ex.exerciseId ?? idx}`}
@@ -324,10 +351,14 @@ export default function Workouts() {
                           <div className="mt-1 space-y-1 text-xs text-emerald-800">
                             {(ex.sets ?? []).map((set, i) => (
                               <div key={i} className="flex items-center gap-2">
-                                <span className="font-medium">Serie {i + 1}:</span>
+                                <span className="font-medium">
+                                  Serie {i + 1}:
+                                </span>
                                 <span>{set.reps ?? 0} reps</span>
                                 <span>· {set.weightKg ?? 0} kg</span>
-                                {set.restSec != null && <span>· {set.restSec}s</span>}
+                                {set.restSec != null && (
+                                  <span>· {set.restSec}s</span>
+                                )}
                               </div>
                             ))}
                           </div>

@@ -38,7 +38,7 @@ export default function Dashboard() {
           <div className="flex items-center gap-3">
             <div className="relative h-12 w-12 overflow-hidden rounded-2xl border border-emerald-400/60 bg-emerald-800/50 shadow-lg shadow-emerald-900/50">
               <Image
-                src="/gymioz-appicon.jpg"
+                src="/logo1.png"
                 alt="Gymioz icon"
                 fill
                 sizes="48px"
@@ -46,7 +46,9 @@ export default function Dashboard() {
                 priority
               />
             </div>
-            <h1 className="text-3xl font-extrabold text-white drop-shadow">Gymioz</h1>
+            <h1 className="text-3xl font-extrabold text-white drop-shadow">
+              Gymioz
+            </h1>
           </div>
           <Link
             href="/profile"
@@ -100,7 +102,7 @@ export default function Dashboard() {
         <div className="relative mt-4 overflow-hidden rounded-3xl border border-emerald-700/40 bg-emerald-900/40 shadow-2xl shadow-emerald-900/50">
           <div className="absolute inset-0">
             <Image
-              src="/gymioz-logo.png"
+              src="/logo_grande3.jpg"
               alt="Gymioz collage"
               fill
               className="object-cover opacity-60"
@@ -108,15 +110,9 @@ export default function Dashboard() {
             />
             <div className="absolute inset-0 bg-gradient-to-r from-emerald-950/80 via-emerald-900/30 to-transparent" />
           </div>
-          <div className="relative p-6">
-            <p className="text-xs uppercase tracking-[0.25em] text-emerald-100">
+          <div className="relative flex h-40 items-end p-6">
+            <p className="text-xs uppercase tracking-[0.25em] text-emerald-100 drop-shadow">
               Fuerte · Simple · Preciso
-            </p>
-            <p className="mt-2 text-2xl font-bold text-white">
-              Entrena sin distracciones
-            </p>
-            <p className="mt-2 text-sm text-emerald-100/90">
-              Mantén la racha y registra tus marcas para ver la mejora.
             </p>
           </div>
         </div>

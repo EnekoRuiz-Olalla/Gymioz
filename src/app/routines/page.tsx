@@ -17,6 +17,7 @@ import Image from "next/image";
 type Template = {
   id: string;
   name: string;
+  description?: string;
   days: {
     id: string;
     name: string;
@@ -57,7 +58,9 @@ export default function Routines() {
   const [error, setError] = useState("");
   const [deletingId, setDeletingId] = useState("");
   const [catalog, setCatalog] = useState<Record<string, ExerciseCatalog>>({});
-  const [detailExercise, setDetailExercise] = useState<ExerciseDetail | null>(null);
+  const [detailExercise, setDetailExercise] = useState<ExerciseDetail | null>(
+    null
+  );
 
   useEffect(() => {
     async function load() {
@@ -117,7 +120,7 @@ export default function Routines() {
           <div className="flex items-center gap-3">
             <div className="relative h-10 w-10 overflow-hidden rounded-2xl border border-emerald-400/60 bg-emerald-800/50 shadow-lg shadow-emerald-900/50">
               <Image
-                src="/gymioz-appicon.jpg"
+                src="/logo1.png"
                 alt="Gymioz"
                 fill
                 sizes="40px"
@@ -133,7 +136,7 @@ export default function Routines() {
                 Tus rutinas
               </h1>
               <p className="text-xs text-emerald-100/90">
-                Máximo 3 por usuario ({routines.length}/3)
+                Máximo 3 ({routines.length}/3)
               </p>
             </div>
           </div>
@@ -178,6 +181,9 @@ export default function Routines() {
                     <h2 className="text-lg font-semibold text-gray-900">
                       {r.name}
                     </h2>
+                    {r.description && (
+                      <p className="text-sm text-gray-700">{r.description}</p>
+                    )}
                     <p className="text-xs text-emerald-700">
                       {r.days?.length ?? 0} día(s)
                     </p>
@@ -199,13 +205,13 @@ export default function Routines() {
                   </div>
                 </div>
 
-              <div className="space-y-2">
-                {(r.days ?? []).map((d) => (
-                  <details
-                    key={d.id}
-                    className="group rounded-2xl border border-emerald-200 px-3 py-2 bg-white/80"
-                  >
-                    <summary className="flex cursor-pointer items-center justify-between list-none">
+                <div className="space-y-2">
+                  {(r.days ?? []).map((d) => (
+                    <details
+                      key={d.id}
+                      className="group rounded-2xl border border-emerald-200 px-3 py-2 bg-white/80"
+                    >
+                      <summary className="flex cursor-pointer items-center justify-between list-none">
                         <div>
                           <p className="text-sm font-medium text-gray-900">
                             {d.name}
@@ -221,7 +227,8 @@ export default function Routines() {
                             key={ex.id ?? idx}
                             className="cursor-pointer rounded-md bg-gray-50 px-3 py-2 ring-1 ring-gray-100 transition hover:bg-emerald-50"
                             onClick={() => {
-                              const cat = catalog[ex.exerciseId ?? ex.id ?? ""] ?? null;
+                              const cat =
+                                catalog[ex.exerciseId ?? ex.id ?? ""] ?? null;
                               setDetailExercise({
                                 name: ex.name,
                                 muscleGroup: cat?.muscleGroup,
@@ -263,7 +270,9 @@ export default function Routines() {
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-4 py-10">
           <div className="w-full max-w-3xl rounded-3xl border border-emerald-800/50 bg-emerald-950/90 text-white shadow-2xl shadow-emerald-900/60 backdrop-blur-lg">
             <div className="flex items-center justify-between border-b border-emerald-800/60 px-5 py-4">
-              <p className="text-sm font-semibold text-emerald-50">Detalle de ejercicio</p>
+              <p className="text-sm font-semibold text-emerald-50">
+                Detalle de ejercicio
+              </p>
               <button
                 onClick={() => setDetailExercise(null)}
                 className="text-sm text-emerald-200 hover:text-white"
@@ -272,7 +281,9 @@ export default function Routines() {
               </button>
             </div>
             <div className="p-5 space-y-3">
-              <h3 className="text-xl font-semibold text-white">{detailExercise.name}</h3>
+              <h3 className="text-xl font-semibold text-white">
+                {detailExercise.name}
+              </h3>
               <div className="flex flex-wrap items-center gap-2 text-sm text-emerald-100">
                 <span>{detailExercise.type ?? "—"}</span>
                 <span>· {detailExercise.muscleGroup ?? "—"}</span>
@@ -281,12 +292,13 @@ export default function Routines() {
               <div className="rounded-2xl bg-emerald-900/40 p-4 ring-1 ring-emerald-800/60">
                 {(() => {
                   const frames =
-                    detailExercise.image?.gallery && detailExercise.image.gallery.length
+                    detailExercise.image?.gallery &&
+                    detailExercise.image.gallery.length
                       ? detailExercise.image.gallery
                       : detailExercise.image?.local
                       ? [detailExercise.image.local]
                       : [];
-                if (frames.length === 0) {
+                  if (frames.length === 0) {
                     return (
                       <div className="flex h-28 w-28 items-center justify-center rounded-2xl bg-emerald-800 text-4xl">
                         🏋️

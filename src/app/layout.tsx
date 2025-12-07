@@ -5,6 +5,7 @@ import "./globals.css";
 import AuthProvider from "@/components/AuthProvider";
 import AuthGate from "@/components/AuthGate";
 import ServiceWorkerRegistrar from "@/components/ServiceWorkerRegistrar";
+import Footer from "@/components/Footer";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({
@@ -36,10 +37,15 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen bg-gray-50 text-gray-900`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen text-white`}
       >
         <AuthProvider>
-          <AuthGate>{children}</AuthGate>
+          <div className="flex min-h-screen flex-col">
+            <AuthGate>
+              <main className="flex-1">{children}</main>
+            </AuthGate>
+            <Footer />
+          </div>
           <ServiceWorkerRegistrar />
         </AuthProvider>
       </body>

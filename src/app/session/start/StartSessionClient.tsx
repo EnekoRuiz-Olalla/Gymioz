@@ -32,6 +32,7 @@ type ExerciseRow = {
 type Template = {
   id: string;
   name: string;
+  description?: string;
   days: { id: string; name: string; exercises: ExerciseRow[] }[];
 };
 type TemplateDoc = Omit<Template, "id">;
@@ -290,7 +291,7 @@ export default function StartSession() {
           <div className="flex items-center gap-3">
             <div className="relative h-10 w-10 overflow-hidden rounded-2xl border border-emerald-400/60 bg-emerald-800/50 shadow-lg shadow-emerald-900/50">
               <Image
-                src="/gymioz-appicon.jpg"
+                src="/icon-192.png"
                 alt="Gymioz"
                 fill
                 sizes="40px"

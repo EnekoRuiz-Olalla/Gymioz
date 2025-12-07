@@ -28,7 +28,9 @@ export default function SignIn() {
       r.push("/dashboard");
     } catch (e: unknown) {
       setErr(
-        e instanceof FirebaseError ? e.message : "Ha ocurrido un error inesperado."
+        e instanceof FirebaseError
+          ? e.message
+          : "Ha ocurrido un error inesperado."
       );
     }
   }
@@ -47,7 +49,9 @@ export default function SignIn() {
       r.push("/dashboard");
     } catch (e: unknown) {
       setErr(
-        e instanceof FirebaseError ? e.message : "Ha ocurrido un error inesperado."
+        e instanceof FirebaseError
+          ? e.message
+          : "Ha ocurrido un error inesperado."
       );
     }
   }
@@ -60,7 +64,7 @@ export default function SignIn() {
           <div className="flex items-center gap-3">
             <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-2xl border border-emerald-400/60 bg-emerald-800/50 shadow-lg shadow-emerald-900/50">
               <Image
-                src="/gymioz-appicon.jpg"
+                src="/logo1.png"
                 alt="Gymioz app icon"
                 fill
                 sizes="64px"
@@ -85,7 +89,7 @@ export default function SignIn() {
 
           <div className="relative h-48 w-full overflow-hidden rounded-3xl border border-emerald-700/50 bg-emerald-950/60 shadow-2xl shadow-emerald-900/40 lg:h-64">
             <Image
-              src="/gymioz-logo.png"
+              src="/logo_grande3.jpg"
               alt="Ilustración Gymioz"
               fill
               className="object-contain"
@@ -173,7 +177,9 @@ export default function SignIn() {
                   className="w-full rounded-lg border border-gray-300 px-3 py-2 text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-emerald-600"
                   value={pass}
                   onChange={(e) => setPass(e.target.value)}
-                  autoComplete={mode === "signin" ? "current-password" : "new-password"}
+                  autoComplete={
+                    mode === "signin" ? "current-password" : "new-password"
+                  }
                   placeholder="••••••••"
                   minLength={6}
                   required

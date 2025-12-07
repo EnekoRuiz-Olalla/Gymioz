@@ -51,6 +51,7 @@ type CatalogExercise = {
 };
 type TemplateDoc = {
   name?: string;
+  description?: string;
   days?: {
     id?: string;
     name?: string;
@@ -76,6 +77,7 @@ export default function NewWorkoutClient() {
   const { user } = useAuth();
   const templateId = searchParams.get("templateId");
   const [name, setName] = useState("");
+  const [description, setDescription] = useState("");
   const [days, setDays] = useState<DayBlock[]>([
     { id: uid(), name: "Día 1", exercises: [] },
   ]);
@@ -123,6 +125,7 @@ export default function NewWorkoutClient() {
         }
         const data = snap.data() as TemplateDoc;
         setName(data.name ?? "");
+        setDescription(data.description ?? "");
         const mapped: DayBlock[] = (data.days || []).map((d) => ({
           id: d.id || uid(),
           name: d.name || "Día",
@@ -140,7 +143,9 @@ export default function NewWorkoutClient() {
             })),
           })),
         }));
-        setDays(mapped.length ? mapped : [{ id: uid(), name: "Día 1", exercises: [] }]);
+        setDays(
+          mapped.length ? mapped : [{ id: uid(), name: "Día 1", exercises: [] }]
+        );
       } catch (e) {
         console.error(e);
         setError("No se pudo cargar la rutina.");
@@ -195,7 +200,9 @@ export default function NewWorkoutClient() {
                     ex.equipment === "peso corporal"
                       ? "https://via.placeholder.com/80?text=BW"
                       : "https://via.placeholder.com/80?text=Gym",
-                  description: ex.type ? `${ex.type} · ${ex.muscleGroup ?? ""}` : "",
+                  description: ex.type
+                    ? `${ex.type} · ${ex.muscleGroup ?? ""}`
+                    : "",
                   sets: Array.from({ length: 3 }, () => ({
                     id: uid(),
                     reps: "10",
@@ -216,7 +223,10 @@ export default function NewWorkoutClient() {
     setDays((prev) =>
       prev.map((d) =>
         d.id === dayId
-          ? { ...d, exercises: d.exercises.filter((ex) => ex.id !== exerciseId) }
+          ? {
+              ...d,
+              exercises: d.exercises.filter((ex) => ex.id !== exerciseId),
+            }
           : d
       )
     );
@@ -316,7 +326,12 @@ export default function NewWorkoutClient() {
     setLoading(true);
     setError("");
     try {
-      const userTemplatesCol = collection(db, "users", user.uid, "workoutTemplates");
+      const userTemplatesCol = collection(
+        db,
+        "users",
+        user.uid,
+        "workoutTemplates"
+      );
       if (!isEditing) {
         // Enforce limit 3 solo al crear
         const countSnap = await getDocs(query(userTemplatesCol, limit(4)));
@@ -330,6 +345,7 @@ export default function NewWorkoutClient() {
       const payload = {
         ownerUid: user.uid,
         name: name.trim(),
+        description: description.trim(),
         days: days.map((d) => ({
           id: d.id,
           name: d.name.trim() || "Día",
@@ -378,7 +394,7 @@ export default function NewWorkoutClient() {
           <div className="flex items-center gap-3">
             <div className="relative h-10 w-10 overflow-hidden rounded-2xl border border-emerald-400/60 bg-emerald-800/50 shadow-lg shadow-emerald-900/50">
               <Image
-                src="/gymioz-appicon.jpg"
+                src="/logo1.png"
                 alt="Gymioz"
                 fill
                 sizes="40px"
@@ -422,6 +438,17 @@ export default function NewWorkoutClient() {
               placeholder="Ej: Push/Pull/Legs"
               value={name}
               onChange={(e) => setName(e.target.value)}
+            />
+            <label className="mb-2 mt-4 block text-sm font-medium text-emerald-900">
+              Descripción (opcional)
+            </label>
+            <textarea
+              className="w-full rounded-xl border border-emerald-200 px-3 py-3 text-gray-900 placeholder:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              placeholder="Ej: Rutina push/pull/legs para 4 días, enfocada en progresión de fuerza."
+              value={description}
+              onChange={(e) => setDescription(e.target.value)}
+              rows={3}
+              maxLength={400}
             />
           </div>
 
@@ -471,10 +498,16 @@ export default function NewWorkoutClient() {
                   >
                     <div className="mb-2 flex items-start justify-between">
                       <div>
-                        <p className="text-sm text-emerald-700">Ejercicio {i + 1}</p>
-                        <h3 className="text-lg font-semibold text-gray-900">{ex.name}</h3>
+                        <p className="text-sm text-emerald-700">
+                          Ejercicio {i + 1}
+                        </p>
+                        <h3 className="text-lg font-semibold text-gray-900">
+                          {ex.name}
+                        </h3>
                         {ex.description && (
-                          <p className="text-sm text-gray-600">{ex.description}</p>
+                          <p className="text-sm text-gray-600">
+                            {ex.description}
+                          </p>
                         )}
                       </div>
                       <button
@@ -504,7 +537,13 @@ export default function NewWorkoutClient() {
                                 className="w-16 rounded border border-emerald-200 px-2 py-1 text-sm focus:outline-none focus:ring-1 focus:ring-emerald-500"
                                 value={s.reps}
                                 onChange={(e) =>
-                                  updateSet(day.id, ex.id, s.id, "reps", e.target.value)
+                                  updateSet(
+                                    day.id,
+                                    ex.id,
+                                    s.id,
+                                    "reps",
+                                    e.target.value
+                                  )
                                 }
                               />
                             </label>
@@ -516,7 +555,13 @@ export default function NewWorkoutClient() {
                                 className="w-20 rounded border border-emerald-200 px-2 py-1 text-sm focus:outline-none focus:ring-1 focus:ring-emerald-500"
                                 value={s.weightKg}
                                 onChange={(e) =>
-                                  updateSet(day.id, ex.id, s.id, "weightKg", e.target.value)
+                                  updateSet(
+                                    day.id,
+                                    ex.id,
+                                    s.id,
+                                    "weightKg",
+                                    e.target.value
+                                  )
                                 }
                               />
                             </label>
@@ -530,7 +575,13 @@ export default function NewWorkoutClient() {
                                 className="w-20 rounded border border-emerald-200 px-2 py-1 text-sm focus:outline-none focus:ring-1 focus:ring-emerald-500"
                                 value={s.restSec}
                                 onChange={(e) =>
-                                  updateSet(day.id, ex.id, s.id, "restSec", e.target.value)
+                                  updateSet(
+                                    day.id,
+                                    ex.id,
+                                    s.id,
+                                    "restSec",
+                                    e.target.value
+                                  )
                                 }
                               />
                             </label>
@@ -576,7 +627,11 @@ export default function NewWorkoutClient() {
             className="w-full rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-500 px-4 py-3 text-center text-white font-semibold shadow-xl shadow-emerald-900/40 transition hover:from-emerald-500 hover:to-emerald-400 disabled:cursor-not-allowed disabled:opacity-60"
             type="button"
           >
-            {loading ? "Guardando..." : isEditing ? "Actualizar rutina" : "Guardar rutina"}
+            {loading
+              ? "Guardando..."
+              : isEditing
+              ? "Actualizar rutina"
+              : "Guardar rutina"}
           </button>
         </div>
       </div>
@@ -613,7 +668,9 @@ export default function NewWorkoutClient() {
                 />
                 <div className="mt-3 max-h-[55vh] space-y-2 overflow-y-auto pr-1">
                   {filteredExercises.length === 0 ? (
-                    <p className="p-3 text-sm text-emerald-100/80">Sin resultados</p>
+                    <p className="p-3 text-sm text-emerald-100/80">
+                      Sin resultados
+                    </p>
                   ) : (
                     filteredExercises.map((ex) => (
                       <div
@@ -622,9 +679,12 @@ export default function NewWorkoutClient() {
                         onClick={() => setDetailExercise(ex)}
                       >
                         <div className="min-w-0">
-                          <p className="truncate font-semibold text-white">{ex.name}</p>
+                          <p className="truncate font-semibold text-white">
+                            {ex.name}
+                          </p>
                           <p className="text-xs text-emerald-200">
-                            {ex.type ?? "—"} · {ex.muscleGroup ?? "—"} · {ex.equipment ?? "—"}
+                            {ex.type ?? "—"} · {ex.muscleGroup ?? "—"} ·{" "}
+                            {ex.equipment ?? "—"}
                           </p>
                         </div>
                         <button
